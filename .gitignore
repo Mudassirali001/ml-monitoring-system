@@ -1,0 +1,40 @@
+
+---
+
+## File 2: `.gitignore` *(Bohat Zaroori!)*
+
+Yeh file GitHub ko batati hai ke **kaunsi files push NAHI karni** (jaise log files, cache, passwords, etc.)
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log Files (Ye GitHub pe nahi jaani chahiye)
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
